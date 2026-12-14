@@ -2,15 +2,11 @@
 
 一个本地 Docker 部署的 Web 应用，用于将英文科研 PDF 翻译为中文，并提供左原文/右译文的同步阅读体验。
 
-## 效果演示视频
+## 效果演示
 
-- 标题：`计算机专业科研论文翻译器`
-- 地址：`https://www.bilibili.com/video/BV1EzAZzXE4j/?spm_id_from=333.1387.upload.video_card.click`
-- 时长：`6分47秒`
+![PDF 科研翻译器效果截图](assets/translate_pdf-demo.webp)
 
-[![PDF Translate 在线效果演示](https://i0.hdslb.com/bfs/archive/e6a26b38a1b27c808a6a3e4218439893a5acde13.jpg)](https://www.bilibili.com/video/BV1EzAZzXE4j/?spm_id_from=333.1387.upload.video_card.click)
-
-点击封面可直接打开 B 站视频介绍页。
+> 左侧为英文科研论文原文，右侧为对应的中文译文；页面提供原位翻译（保留原 PDF 样式）功能。
 
 ## 功能特性
 
